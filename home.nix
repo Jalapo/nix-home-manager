@@ -11,6 +11,8 @@
 	net-tools
 	traceroute
 	nmap
+	ollama
+	wezterm
   ];
 
   programs.bash.enable = true;
