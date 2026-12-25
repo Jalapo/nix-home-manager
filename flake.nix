@@ -8,16 +8,17 @@
   };
 
   outputs = { nixpkgs, home-manager, ... }:
-    let                                                   # NEW block
-      mkHome = system: user: home: home-manager.lib.homeManagerConfiguration {
-        pkgs = nixpkgs.legacyPackages.${system};          # CHANGED: was x86_64-linux
+    let
+      mkHome = system: user: home: hostFile: home-manager.lib.homeManagerConfiguration {
+        pkgs = nixpkgs.legacyPackages.${system};
         modules = [
           ./home.nix
-          { home.username = user; home.homeDirectory = home; }   # MOVED from home.nix
+          hostFile
+          { home.username = user; home.homeDirectory = home; }
         ];
       };
     in {
-      homeConfigurations.deck = mkHome "x86_64-linux" "deck" "/home/deck";      # CHANGED
-      homeConfigurations.armada = mkHome "aarch64-linux" "armada" "/var/home/armada";   # NEW
+      homeConfigurations.deck = mkHome "x86_64-linux" "deck" "/home/deck" ./deck.nix;
+      homeConfigurations.armada = mkHome "aarch64-linux" "armada" "/var/home/armada" ./armada.nix;
     };
 }

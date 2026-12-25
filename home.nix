@@ -3,17 +3,7 @@
 
   targets.genericLinux.enable = true;  # helps on non-NixOS distros
 
-  home.packages = with pkgs; [
-	bind
-	mtr
-	net-tools
-	traceroute
-	nmap
-	ollama
-	wezterm
-	fio
-	mdcat
-  ];
+  imports = [ ./packages.nix ]; # global package list
 
   programs.bash.enable = true;
   programs.home-manager.enable = true;
