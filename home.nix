@@ -1,6 +1,4 @@
 { config, pkgs, ... }: {
-  home.username = "deck";
-  home.homeDirectory = "/home/deck";
   home.stateVersion = "26.05";   # set once, never change
 
   targets.genericLinux.enable = true;  # helps on non-NixOS distros
