@@ -9,5 +9,6 @@
         fio
         mdcat
 	fish
+	fzf
   ];
 }
