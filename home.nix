@@ -13,6 +13,8 @@
 	nmap
 	ollama
 	wezterm
+	fio
+	mdcat
   ];
 
   programs.bash.enable = true;
