@@ -12,5 +12,6 @@
 	pkgs-unstable.fzf
 	neovim
 	hyprland
+        hyprlauncher
   ];
 }
