@@ -5,6 +5,8 @@
 
   imports = [ ./packages.nix ]; # global package list
 
+  xdg.configFile."fish/conf.d/fzf.fish".source = ./fish/fzf.fish;
+
   programs.bash.enable = true;
   programs.home-manager.enable = true;
 }
