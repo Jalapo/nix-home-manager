@@ -3,9 +3,10 @@
 
   targets.genericLinux.enable = true;  # helps on non-NixOS distros
 
-  imports = [ ./packages.nix ]; # global package list
-
-  xdg.configFile."fish/conf.d/fzf.fish".source = ./fish/fzf.fish;
+  imports = [
+    ./packages.nix # global package list
+    ./xdg-config # common package configs
+  ];
 
   programs.bash.enable = true;
   programs.home-manager.enable = true;
