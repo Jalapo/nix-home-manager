@@ -1,4 +1,4 @@
-{ pkgs, ... }: {
+{ pkgs, pkgs-unstable, ... }: {
   home.packages = with pkgs; [
         bind
         mtr
@@ -9,7 +9,7 @@
         fio
         mdcat
 	fish
-	fzf
+	pkgs-unstable.fzf
 	neovim
 	hyprland
   ];
