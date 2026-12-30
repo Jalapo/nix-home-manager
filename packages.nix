@@ -10,5 +10,6 @@
         mdcat
 	fish
 	fzf
+	hyprland
   ];
 }
