@@ -12,7 +12,9 @@
 	pkgs-unstable.fzf
 	neovim
 	hyprland
-	hyprlauncher
+	  hyprlauncher
 	waybar
+	  font-awesome
+	  nerd-fonts.jetbrains-mono
   ];
 }
