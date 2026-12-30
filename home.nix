@@ -11,5 +11,9 @@
   programs.bash.enable = true;
   programs.home-manager.enable = true;
 
-  fonts.fontconfig.enable = true;
+  fonts.fontconfig.enable = true; # allow packages to use/configure additional fonts
+
+  home.sessionVariables = {
+    EDITOR = "nvim";
+  };
 }
