@@ -10,6 +10,7 @@
         mdcat
 	fish
 	fzf
+	neovim
 	hyprland
   ];
 }
