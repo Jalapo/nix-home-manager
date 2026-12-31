@@ -13,8 +13,14 @@
 	neovim
 	hyprland
 	  hyprlauncher
-	waybar
+	  waybar
 	  font-awesome
 	  nerd-fonts.jetbrains-mono
+	  hyprpolkitagent
+	  hyprpaper
+	  swaynotificationcenter
+	  xdg-desktop-portal-hyprland
+	  wl-clipboard
+	  hyprpicker
   ];
 }

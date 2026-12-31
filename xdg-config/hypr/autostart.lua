@@ -1,0 +1,8 @@
+hl.on("hyprland.start", function () 
+  hl.exec_cmd("waybar")
+  hl.exec_cmd("hyprpaper")
+  hl.exec_cmd("swaync")
+  hl.exec_cmd(terminal)
+  hl.exec_cmd("~/.nix-profile/libexec/hyprpolkitagent")
+  hl.exec_cmd("~/.nix-profile/libexec/xdg-desktop-portal-hyprland & sleep 2; systemctl --user restart xdg-desktop-portal")
+end)
